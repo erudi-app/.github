@@ -1,6 +1,6 @@
 # Erudi
 
-**The sovereign, open source AI workspace.** AI that works for you, with code you can read, change and run yourself.
+**The ultimate open source AI workspace.** AI that works for you, with code you can read, change and run yourself.
 
 ## Projects
 
